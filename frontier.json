@@ -1,0 +1,12 @@
+{
+  "slug": "grand-prairie-audit",
+  "nodeId": "grand-prairie-audit",
+  "title": "Grand Prairie spending audit",
+  "shortLabel": "Grand Prairie audit",
+  "question": "Where does Grand Prairie's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-grand-prairie-audit",
+  "benchmarkToolsSha": null
+}
